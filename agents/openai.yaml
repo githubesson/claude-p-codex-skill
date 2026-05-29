@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude P"
+  short_description: "Use and explain the claude-p wrapper"
+  default_prompt: "Use $claude-p to run a concise prompt through claude-p and summarize the result."
